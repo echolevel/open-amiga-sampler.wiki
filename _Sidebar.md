@@ -14,7 +14,7 @@
 * [What's the aim in terms of quality and application?](https://github.com/echolevel/open-amiga-sampler/wiki/What's-the-aim-in-terms-of-quality-and-application%3F)
 * [What about those edge cases? Who is OAS not aimed at?](https://github.com/echolevel/open-amiga-sampler/wiki/What-about-those-edge-cases%3F-Who-is-OAS-not-aimed-at%3F)
 * [How compatible is OAS with existing software? (Work in progress, submissions welcome)](https://github.com/echolevel/open-amiga-sampler/wiki/How-compatible-is-OAS-with-existing-software%3F-(Work-in-progress,-submissions-welcome))
-* [What next?](https://github.com/echolevel/open-amiga-sampler/wiki/What-next%3F)
+* [Current status](https://github.com/echolevel/open-amiga-sampler/wiki/Current-status)
 
 ### Production & Availability
 
