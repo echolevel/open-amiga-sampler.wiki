@@ -1,3 +1,5 @@
+### [Home](https://github.com/echolevel/open-amiga-sampler/wiki)
+
 ### Background
 
 ***
