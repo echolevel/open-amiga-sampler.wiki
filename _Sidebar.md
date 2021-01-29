@@ -19,7 +19,7 @@
 ### Production & Availability
 
 ***
-* [Current status](https://github.com/echolevel/open-amiga-sampler/wiki/Current-status)
+* [Availability](https://github.com/echolevel/open-amiga-sampler/wiki/Availability)
 * [DIY assembly](https://github.com/echolevel/open-amiga-sampler/wiki/DIY-assembly)
 
 ### Appendices
