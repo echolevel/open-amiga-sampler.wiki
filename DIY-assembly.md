@@ -1,4 +1,4 @@
-Production runs of OAS units are likely to be rare and sporadic, unless a third party decides to manufacture and sell them. If you want to build your own, here's what you'll need to do:
+If you want to build your own OAS, here's what you'll need to do:
 
 * obtain a printed circuit board, either by participating in a community group buy or by ordering your own from one of the many quick-turnaround PCB prototyping services around the world
 * purchase all the components on the BOM (bill of materials) 
