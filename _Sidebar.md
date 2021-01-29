@@ -8,7 +8,7 @@
 
 ***
 * [How do they work?](https://github.com/echolevel/open-amiga-sampler/wiki/How-do-they-work%3F)
-* [%E2%9A%A0%EF%B8%8F-WARNING](https://github.com/echolevel/open-amiga-sampler/wiki/%E2%9A%A0%EF%B8%8F-WARNING)
+* [⚠️ WARNING](https://github.com/echolevel/open-amiga-sampler/wiki/%E2%9A%A0%EF%B8%8F-WARNING)
 * [That WARNING sounds serious. How did you test your design without risking Amiga hardware?](https://github.com/echolevel/open-amiga-sampler/wiki/That-WARNING-sounds-serious.-How-did-you-test-your-design-without-risking-your-Amiga-hardware%3F)
 * [Why is this sampler design mono, not stereo?](https://github.com/echolevel/open-amiga-sampler/wiki/Why-is-this-sampler-design-mono,-not-stereo%3F)
 * [What's the aim in terms of quality and application?](https://github.com/echolevel/open-amiga-sampler/wiki/What's-the-aim-in-terms-of-quality-and-application%3F)
